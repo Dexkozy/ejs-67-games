@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Game Hub</title>
+<style>
+  body {margin:0;font-family:Arial,sans-serif;background:#121212;color:#fff;}
+  header{background:#1f1f1f;padding:1rem;text-align:center;font-size:2rem;}
+  .game-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;padding:1rem;}
+  .game-card{background:#1f1f1f;border-radius:10px;overflow:hidden;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;text-align:center;}
+  .game-card:hover{transform:scale(1.05);box-shadow:0 0 10px #ff4500;}
+  .game-card iframe{width:100%;height:200px;border:none;}
+  .game-card h3{margin:0.5rem;font-size:1rem;}
+</style>
+</head>
+<body>
+<header>Ultimate Game Hub</header>
+<div class="game-grid">
+
+<div class="game-card">
+<iframe src="https://idev.games/games/jump-hero" allowfullscreen></iframe>
+<h3>Jump Hero</h3>
+</div>
+
+<div class="game-card">
+<iframe src="https://idev.games/games/adventure-quest-mushroom-forest" allowfullscreen></iframe>
+<h3>Mushroom Forest</h3>
+</div>
+
+<div class="game-card">
+<iframe src="https://1000webgames.com/games/thecargo2/html5/" allowfullscreen></iframe>
+<h3>The Cargo 2</h3>
+</div>
+
+<div class="game-card">
+<iframe src="https://1000webgames.com/games/park_the_taxi_3/html5/" allowfullscreen></iframe>
+<h3>Park The Taxi 3</h3>
+</div>
+
+<div class="game-card">
+<iframe src="https://gamesnacks.com/embed/0kpe39d617he8" allowfullscreen></iframe>
+<h3>Word Challenge</h3>
+</div>
+
+</div>
+</body>
+</html>
